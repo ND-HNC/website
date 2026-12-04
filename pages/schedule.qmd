@@ -10,7 +10,7 @@ toc-depth: 2
 
 ::: {style="font-size: 70%"}
 
-Calendar only visible to Notre Dame. Tips for viewing embedded calendar: (1) Allow cookies, (2) Select "Add to Google Calendar" then sign in with ND credentials.
+Calendar events are only visible to Notre Dame accounts. Tips for viewing embedded calendar: (1) Allow cookies, (2) Select "Add to Google Calendar" then sign in with ND credentials.
 
 :::
 

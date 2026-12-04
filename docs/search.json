@@ -446,7 +446,7 @@
     "href": "pages/news.html",
     "title": "News",
     "section": "",
-    "text": "Special Visit and Blessing\n\n\n\n\n\nUniversity President Blessed New State-of-the-Art MRI at Human Neuroimaging Center\n2026-10-16\nUniversity President Rev. Robert A. Dowd, C.S.C., recently visited Notre Dame’s Human Neuroimaging Center to bless its flagship instrument: a new Siemens Cima.X 3 Tesla MRI system.\n\n\n\n\n\nIn keeping with Notre Dame’s Catholic mission to place research in service of the common good, Fr. Dowd blessed the high-field scanner, dedicating the technology to truth, healing, and human flourishing. He then personally experienced the strength of the 3 Tesla magnetic field.\n\n\n\n\n\nThe Siemens Cima.X 3T MRI scanner represents a major leap forward for neuroimaging at Notre Dame. Equipped with advanced gradient performance and cutting-edge imaging technology, the system enables researchers across disciplines to capture high-resolution images of brain structure and function with unprecedented clarity.\nThe installation of the Cima.X scanner marks an exciting milestone for the Human Neuroimaging Center, bolstering Notre Dame’s position at the forefront of brain research and human health discovery.",
+    "text": "Special Visit and Blessing\n\n\n\n\n\nUniversity President Blessed New State-of-the-Art MRI at Human Neuroimaging Center\n2026-10-16\nUniversity President Rev. Robert A. Dowd, C.S.C., recently visited Notre Dame’s Human Neuroimaging Center to bless its flagship instrument: a new Siemens Cima.X 3 Tesla MRI system.\n\n\n\n\n\nIn keeping with Notre Dame’s Catholic mission to place research in service of the common good, Fr. Dowd blessed the high-field scanner, dedicating the technology to truth, healing, and human flourishing. He then personally experienced the strength of the 3 Tesla magnetic field.\n\n\n\n\n\nThe Siemens Cima.X 3T MRI scanner represents a major leap forward for neuroimaging at Notre Dame. Equipped with advanced gradient performance and cutting-edge imaging technology, the system enables researchers across disciplines to capture high-resolution images of brain structure and function with unprecedented clarity.\nThe installation of the Cima.X scanner marks an exciting milestone for the Human Neuroimaging Center, bolstering Notre Dame’s position at the forefront of brain research and human health discovery.\n\n\nThe Magnet Arrives\n\n\n\n\n\nSiemens MAGNETOM Cima.X 3T arrives at Notre Dame!\n2026-04-02\nSee full coverage here.",
     "crumbs": [
       "News"
     ]
@@ -469,6 +469,16 @@
     "text": "Documents to serve as reference, support logging, and provide operational support.\nThe MRI Safety Screen (Form RO01) is found here.\n\n\n\n\n\n\n\n\n\n\n\n\nNumber\nTitle\nDocument\n\n\n\n\n\nGA01\nACR MRI Safety\nLink\n\n\n\nGA02\nOHRP 2007\nLink\n\n\n\nGA03\nFDA Reports\nLink\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNumber\nTitle\nDocument\n\n\n\n\n\nLG01\nHardware Issue\nLink\n\n\n\nLG02\nHardware Maintenance\nLink\n\n\n\nLG03\nIncidents\nLink\n\n\n\nLG04\nCompliance\nLink\n\n\n\nLG05\nShadow Hours\nLink\n\n\n\nLG06\nACR QA\nLink\n\n\n\nLGO7\nAccession Log\nLink\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNumber\nTitle\nDocument\n\n\n\n\n\nRO01\nMRI Safety Screen\nLink\n\n\n\nRO02\nArrival Instructions\nBlue, White\n\n\n\nRO03\nND-HNC Layout\nLink\n\n\n\nRO04\nMRI Reservation\nLink\n\n\n\nRO05\nNew Project\nLink",
     "crumbs": [
       "Forms"
+    ]
+  },
+  {
+    "objectID": "pages/equipment.html",
+    "href": "pages/equipment.html",
+    "title": "Equipment",
+    "section": "",
+    "text": "This page provides both Equipment Overviews and Statements for hardware available at the ND-HNC. To support grant applications, we provide technical statements describing:\n\nMRI Simulator\nMagnetom Cima.X\nStimulus Equipment\nDICOM Management\ncompute resources\n\nThe Facilities page is also relevant for grant preparation.",
+    "crumbs": [
+      "Equipment"
     ]
   },
   {
@@ -636,17 +646,7 @@
     "href": "index.html",
     "title": "Notre Dame Human Neuroimaging Center",
     "section": "",
-    "text": "Siemens MAGNETOM Cima.X 3T arrives at Notre Dame!",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#join-us",
-    "href": "index.html#join-us",
-    "title": "Notre Dame Human Neuroimaging Center",
-    "section": "Join Us",
-    "text": "Join Us\n\nContact: nd-hnc@nd.edu.\nTours: schedule with ND-HNC Staff.\nPrepare: fill out the MRI Safety Screen before visiting MRI Zones 3 & 4.\nVisit: follow these Directions or download this flyer.",
+    "text": "See recent news.",
     "crumbs": [
       "Home"
     ]
@@ -656,27 +656,17 @@
     "href": "index.html#about",
     "title": "Notre Dame Human Neuroimaging Center",
     "section": "About",
-    "text": "About\nWe provide operational support for every step of research conducted at the Notre Dame Human Neuroimaging Center (ND-HNC):\n\nFacilities and Equipment: Orient to available resources.\nTraining: Gain access to the center.\nSchedule: Book facilities.\nOperate: Use equipment to collect data.\nCompute: Develop codebase, sandbox testing, local computing, parallelization.\nStorage: Keep and manage data at various project stages.",
+    "text": "About\nWe provide operational support for every step of research conducted at the Notre Dame Human Neuroimaging Center (ND-HNC):\n\nFacilities and Equipment: Orient to available resources.\nTraining: Gain access to the center.\nSchedule: Book facilities.\nOperate: Use equipment to collect data.\nCompute: Develop codebase, sandbox testing, local computing, parallelization.\nStorage: Keep and manage data at various project stages.\n\n\nOperation Documents\n\nForms: MRI Safety screener, other helpful documents.\nPolicies: ND-HNC policies for use.\nSOPs: Standard Operating Procedures.\n\n\n\nAdditional Resources\n\n\nNews: Exciting events involving the ND-HNC.\nPeople: Connect with ND-HNC staff.",
     "crumbs": [
       "Home"
     ]
   },
   {
-    "objectID": "index.html#operation-documents",
-    "href": "index.html#operation-documents",
+    "objectID": "index.html#join-us",
+    "href": "index.html#join-us",
     "title": "Notre Dame Human Neuroimaging Center",
-    "section": "Operation Documents",
-    "text": "Operation Documents\n\nForms: MRI Safety screener, other helpful documents.\nPolicies: ND-HNC policies for use.\nSOPs: Standard Operating Procedures.",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#additional-resources",
-    "href": "index.html#additional-resources",
-    "title": "Notre Dame Human Neuroimaging Center",
-    "section": "Additional Resources",
-    "text": "Additional Resources\n\n\nNews: Exciting events involving the ND-HNC.\nPeople: Connect with ND-HNC staff.",
+    "section": "Join Us",
+    "text": "Join Us\n\nContact: nd-hnc@nd.edu for tours and information.\nPrepare: fill out the MRI Safety Screen and send it to Jeff Fox before visiting MRI Zones 3 & 4.\nVisit: follow these Directions or download this flyer.",
     "crumbs": [
       "Home"
     ]
@@ -764,6 +754,16 @@
     "text": "Researchers\nFor access as a researcher, please reference the following SOPs:\n\nSOP 301: Building Access.\nSOP 202: Zone Access.",
     "crumbs": [
       "Directions"
+    ]
+  },
+  {
+    "objectID": "pages/facilities.html",
+    "href": "pages/facilities.html",
+    "title": "Facilities",
+    "section": "",
+    "text": "This page provides technical facility statements to support grant applications, describing:\n\nThe center\nMRI Scanner\nPersonnel\nEEG and TMS\nComputing resources\n\nThe Equipment page is also relevant for grant preparation.",
+    "crumbs": [
+      "Facilities"
     ]
   },
   {

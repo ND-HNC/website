@@ -9,10 +9,13 @@ project:
 website:
   title: "ND-HNC"
   open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
-  page-footer: "Created by Nathan Muncy with [Quarto](https://quarto.org){target='_blank'}."
+  page-footer:
+    center: "Created by Nathan Muncy with [Quarto](https://quarto.org){target='_blank'}."
+    background: "#0c2340"
   sidebar:
     style: "docked"
     search: true
+    background: "#DBDBDB"
     logo: media/nd_brand/nd_logo.png
     contents:
       - text: Home
@@ -64,9 +67,8 @@ robots:
 
 format:
   html:
-    # backgroundcolor: "#D3D3D3"
+    # backgroundcolor: "#"
     fontcolor: "#0c2340"
-    linkcolor: "#ae9142"
+    linkcolor: "#8c7535"
     # mainfont: "adobe garamond premier"
     theme: [cosmo, styles.scss]
-
