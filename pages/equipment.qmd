@@ -4,10 +4,18 @@ toc: true
 toc-depth: 4
 ---
 
-![](../media/pages/blessing_team.jpeg){width=75% fig-align="left"}
+<!-- ![](../media/pages/mri.jpg){width=75% fig-align="left"} -->
 
 # Overview
-This page provides Equipment [Overviews](#sec:equip-over) and [Statements](#sec:equip-state) for hardware available at the ND-HNC. For grant applications, we provide technical statements describing the: [MRI Simulator](#ssec:state-mock), [Magnetom Cima.X](#ssec:state-mri), [Stimulus Equipment](#ssec:state-task-present), [DICOM Management](#ssec:state-dicom), and [compute resources](#ssec:state-compute). The [Facilities](../pages/facilities.qmd) page is also relevant for grant preparation.
+This page provides both Equipment [Overviews](#sec:equip-over) and [Statements](#sec:equip-state) for hardware available at the ND-HNC. To support grant applications, we provide technical statements describing:
+
+- [MRI Simulator](#ssec:state-mock)
+- [Magnetom Cima.X](#ssec:state-mri)
+- [Stimulus Equipment](#ssec:state-task-present)
+- [DICOM Management](#ssec:state-dicom)
+- [compute resources](#ssec:state-compute)
+
+The [Facilities](../pages/facilities.qmd) page is also relevant for grant preparation.
 
 
 <!-- For quick navigation within this page:

@@ -5,37 +5,29 @@ toc-depth: 4
 lightbox: true
 ---
 
-![Copyright: Rawpixel Ltd.](../media/pages/cpr_training.jpg){width=60% fig-align="left"}
+![Copyright: Rawpixel Ltd.](../media/pages/cpr_training.jpg){width=75% fig-align="left"}
 
 ## Overview
 The ND-HNC follows the American College of Radiology recommendations for building layout and MRI access: the ND-HNC is comprised of restricted Safety Zones (1-4, below) and specialized training is required to gain access to Zones 2-4.
 
 All researchers, staff, and faculty who wish to enter Zones 2-4 must complete the appropriate level of training. This helps to ensure that everyone working at the ND-HNC, whether or not they are collecting MRI data, understands the importance of MRI safety and the relevant procedures and policies. Please see SOP [202](../resources/sops/200_operation/2_zone_access/sop_202_zone_access.pdf){target="_blank"} for additional details.
 
-**Please register [here](https://nd.qualtrics.com/jfe/form/SV_3lcjn6KulWrGw3c) for an upcoming training session.**
+<!-- **Please register [here](https://nd.qualtrics.com/jfe/form/SV_3lcjn6KulWrGw3c) for an upcoming training session.** -->
 
 ## Upcoming Trainings {#ssec:train}
 
 Please review the schedule to select the relevant training session (and see [Level Description](#ssec:level-desc) for help determining the appropriate access Level).
 
-| Topic | Date | Time | Location |
-|-----|-----|-----|-----|
-| Level 1 | 2026-09-09 | 9-11am | VFPC 148 |
-| Level 1 | 2026-10-05 | 9-11am | VFPC 148 |
-| Level 1 | 2027-02-02 | 9-11am | VFPC 148 |
-| Level 1 | 2027-03-02 | 9-11am | VFPC 148 |
-| Level 2 | 2026-09-09 | 12-2pm | VFPC 148 |
-| Level 2 | 2026-10-05 | 12-2pm | VFPC 148 |
-| Level 2 | 2027-02-02 | 12-2pm | VFPC 148 |
-| Level 2 | 2027-03-02 | 12-2pm | VFPC 148 |
-| CPR/AED | 2026-11-09 | 10am-1pm | HMH 319 |
+| Topic | Upcoming Dates | Time | Location | |
+|-----|-----|-----|-----|-----|
+| Level 1 | Feb & Mar 02, 2027 | 9-11am | VFPC 148 | [Register](https://nd.qualtrics.com/jfe/form/SV_ezAY1Q5aKQSxdxI){.btn .rounded-3 style="background-color: #003087; color: white; border-color: #003087;" target="_blank"} |
+| Level 2 | Feb & Mar 02, 2027 | 12-2pm | VFPC 148 | [Register](https://nd.qualtrics.com/jfe/form/SV_cuxYIXHD13Mosnk){.btn .rounded-3 style="background-color: #003087; color: white; border-color: #003087;" target="_blank"} |
+| CPR/AED | TBD | TBD | HMH 319 | [Register](https://nd.qualtrics.com/jfe/form/SV_5tASXEG5ZQ2nbN4){.btn .rounded-3 style="background-color: #003087; color: white; border-color: #003087;" target="_blank"} |
 
-: {tbl-colwidths="[25,25,25,25]"}
+: {tbl-colwidths="[15,20,15,15,20]"}
 
 Additional notes:
 
-- Levels 1 & 2 are independent, you do not need to be Level 1 to register for Level 2.
-- Level 1 & 2 trainings are limited to 48 attendees.
 - CPR/AED is required for Level 2 and above (recommended for Level 1).
 - CPR/AED training cost is $65/person and is limited to 18 attendees.
 

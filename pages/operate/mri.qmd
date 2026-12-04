@@ -10,7 +10,21 @@ toc-depth: 2
 
 Step-by-step instructions for conducting human subject research with the MRI scaner.
 
-# Boot Control System
+Basic Controls:
+
+1. [Boot Control System](#sec-boot)
+1. [Start Session](#sec-start)
+1. [Table Control](#sec-table)
+1. [Head Coils](#sec-head)
+1. [Scan Controls](#sec-scancontrol)
+
+Operation:
+
+1. [Run Coil QA](#sec-qa)
+1. [Reduce Artifacts](#sec-art)
+
+
+# Boot Control System {#sec-boot}
 ## Power Up
 
 1. Verify Power Panel is unlocked.
@@ -44,7 +58,7 @@ Step-by-step instructions for conducting human subject research with the MRI sca
 ![](../../media/pages/boot_6.jpg){width=50% fig-align="center"}
 
 
-# Start Session
+# Start Session {#sec-start}
 ## Login to Control Computer
 
 1. Select "Unlock" on main screen.
@@ -100,7 +114,7 @@ Step-by-step instructions for conducting human subject research with the MRI sca
 
 ![](../../media/pages/reg_accessionnumber.jpg){width=70% fig-align="center"}
 
-# Table Control
+# Table Control {#sec-table}
 
 ## Table Attributes
 
@@ -149,8 +163,51 @@ To Position:
 1. Begin scanning.
 
 
+# Head Coils {#sec-head}
 
-# Scan Controls: Basic Screens
+## Head 32
+- Limited to head examinations.
+- A mirror can be attached so subjects can see out.
+
+### Positioning the Coil
+1. Position the coil at the head end of the table making sure that it is at the end stop of the table.
+1. Simultaneously pull both upper coil releases forward and lift upper coil vertically.
+1. Connect the plug of the lower coil into coil socket #1.
+1. Place a pad on the coil.
+1. Position the head of the participant in the lower coil.
+1. Place the upper coil so that it locks in place on the lower coil.
+1. Connect the plug of the upper coil into coil socket #2.
+1. Align the laser-light localizer with the center of the region of interest.
+1. Advance the table to center.
+1. Start then measurements.
+
+![](../../media/pages/coil_imageL.jpg){width=60% fig-align="center"}
+
+![](../../media/pages/coil_imageM.jpg){width=60% fig-align="center"}
+
+## Head/Neck 64
+- Can perform head and/or neck exams.
+- Can be used for larger area of coverage than Head 32 coil.
+- A mirror can be attached to this coil.
+
+### Positioning the Coil
+1. There is a TIM connection at the base of the coil that plugs directly into the socket built into the table. Alignment ridges slide into table grooves and the connection is made when the coil is properly seated.
+1. Upper part of the coil releases by pulling up on the release lever and sliding back slightly.
+1. Place a pad on the coil.
+1. Position the participant in the lower coil.
+1. Place the upper coil onto the lower coil and slide it forward until it locks.
+1. Connect upper coil plug into the coil socket #2.
+1. Align the laser-light localizer to the center mark of the upper coil.
+1. Advance the table to center.
+1. Start then measurements.
+
+![](../../media/pages/coil_imageN.jpg){width=60% fig-align="center"}
+
+![](../../media/pages/coil_imageO.jpg){width=60% fig-align="center"}
+
+![](../../media/pages/coil_imageP.jpg){width=60% fig-align="center"}
+
+# Scan Controls: Basic Screens {#sec-scancontrol}
 
 ## Exam Screen
 
@@ -172,3 +229,118 @@ To Position:
 3. Favorite Tools Area: provides access to preferred functions.
 4. Image Area: displays images and series in segments.
 5. Series Navigator: list all available series for the current patient.
+
+# Run Coil Quality Assurance {#sec-qa}
+
+Quality Assurance (QA) protocols are run (a) after start up and (b) each morning. This ensures equipment are operating within specifications and identifies issues which may compromise data integrity. Logging QAs is important for identifying trends in hardware performance.
+
+## Instructions
+
+1. Select "System Check" on main screen.
+
+![](../../media/pages/mri_QAmainscreen.jpg){width=80% fig-align="center"}
+
+2. Select "Quality Assurance".
+
+![](../../media/pages/mri_QAselect.jpg){width=80% fig-align="center"}
+
+3. Select "Customer Quality Assurance".
+
+![](../../media/pages/mri_QAcustomerselect.jpg){width=80% fig-align="center"}
+
+4. Select "General".
+
+![](../../media/pages/mri_QAselectgeneral.jpg){width=80% fig-align="center"}
+
+5.  Select relevant coil(s).
+
+![](../../media/pages/mri_QAcoilselect.jpg){width=80% fig-align="center"}
+
+6. Follow instructions for positioning each coil and phantom.
+
+    - Phantom must be placed on the blue holder pictured so that the tip of the phantom touches the coil.
+    - Landmark and center coil.
+    - Select "OK" on setup screen.
+    - Scan will run automatically.
+    - The second coil placement instructions will pop up after the first scan is done.
+    - Repeat the positioning instructions for the second coil.
+    - Select "OK".
+    - Once scan is complete remove the phantom and the holder.
+
+![](../../media/pages/mri_QAphantom.jpg){width=80% fig-align="center"}
+
+7. Record QA in Form [LG06](../../resources/forms/form_ACR_QA.pdf).
+
+## Troubleshooting
+
+If the QA does not pass, (it will indicate “failed”) take the following steps:
+
+1. Rerun the QA selecting only that coil.
+2. Bring the table to the "Home" position.
+    1. Set the landmark again.
+    2. Move the table to center.
+    3. Rerun QA making sure the phantom is positioned correctly.
+3. Bring table to "Home" position.
+    1. Unplug and then reseat the coil to ensure that it is plugged in properly.
+    2. Set landmark again.
+    3. Move table to center and rerun QA.
+4. If the QA still fails, inform the MRI technologist who will investigate and then place a service call if necessary.
+
+# Reduce Artifacts {#sec-art}
+
+## Aliasing
+- Signal folds across image.
+- Source is the FOV is too small or parallel imaging failed.
+- Increase the FOV, reduce acceleration factor swap phase/frequency encoding.
+
+![](../../media/pages/artifact_imageA.png){width=60% fig-align="center"}
+
+![](../../media/pages/artifact_imageB.png){width=60% fig-align="center"}
+
+## Gibbs Ringing or Truncation
+- Ripples/ringing at sharp edges.
+- Due to Fourier encoding at abrupt signal transitions (such as CSF and spinal cord).
+- Filter data, decrease voxel size.
+
+![](../../media/pages/artifact_imageC.jpg){width=60% fig-align="center"}
+
+![](../../media/pages/artifact_imageD.jpg){width=60% fig-align="center"}
+
+## Boundary or Partial Voluming
+- Artificial dark lines at tissue boundaries in frequency encoding direction.
+- Fat and water precess at different frequencies shifting fat signal spatially.
+- Increase receive bandwidth, apply fatsat, or adjust echo time.
+
+![](../../media/pages/artifact_imageE.jpeg){width=60% fig-align="center"}
+
+## Motion and Ghosting
+- Blurring or repeated “ghost” copies of moving structures.
+- Caused by breathing, heartbeat, blood/CSF flow, peristalsis.
+- Use gating, breath holds, flow compensation or swap phase/frequency encoding.
+
+![](../../media/pages/artifact_imageF.png){width=60% fig-align="center"}
+
+![](../../media/pages/artifact_imageG.jpg){width=60% fig-align="center"}
+
+![](../../media/pages/artifact_imageH.jpg){width=60% fig-align="center"}
+
+## Magnetic Susceptibility
+- Signal voids (black holes), geometric distortion, or bright signal pile-up near interfaces.
+- Caused by sharp local magnetic field variations from metal implants, surgical clips, air pockets or blood products.
+- Use spin-echo sequences instead of gradient-echo sequences, shorten TE, increase bandwidth or use metal artifact reducing techniques.
+
+![](../../media/pages/artifact_imageI.jpg){width=60% fig-align="center"}
+
+## Zipper
+- A dashed or straight line running across the image along the frequency encoding direction.
+- Caused by external RF leakage or stray simulated echoes.
+- Reclose scan door tightly, remove unshielded devices.
+
+![](../../media/pages/artifact_imageJ.jpg){width=60% fig-align="center"}
+
+## Spike Noise
+- Intermittent unwanted signal.
+- Caused by specific spatial frequency on top of entire image.
+- Check RF hardware for loose connections or broken components. Make sure coils are plugged in and seated correctly.
+
+![](../../media/pages/artifact_imageK.jpg){width=60% fig-align="center"}

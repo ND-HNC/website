@@ -4,10 +4,19 @@ toc: true
 toc-depth: 4
 ---
 
-![](../media/pages/ndhnc_plaque.jpg){width=50% fig-align="left"}
+<!-- ![](../media/pages/ndhnc_plaque.jpg){width=50% fig-align="left"} -->
 
 # Overview
-To support the process of grant preparation we provide here a description of the ND-HNC facilities, including: the [center](#ssec:ndhnc), [MRI Scanner](#ssec:mri), [personnel](#ssec:support), [EEG and TMS](#ssec:eeg), and [computing resources](#ssec:compres). The [Equipment](../pages/equipment.qmd) page is also relevant for grant preparation.
+This page provides technical facility statements to support grant applications, describing:
+
+- [The center](#ssec:ndhnc)
+- [MRI Scanner](#ssec:mri)
+- [Personnel](#ssec:support)
+- [EEG and TMS](#ssec:eeg)
+- [Computing resources](#ssec:compres)
+
+The [Equipment](../pages/equipment.qmd) page is also relevant for grant preparation.
+
 
 <!-- ## ND-HNC Resources
 

@@ -24,3 +24,14 @@ In keeping with Notre Dame’s Catholic mission to place research in service of 
 The Siemens Cima.X 3T MRI scanner represents a major leap forward for neuroimaging at Notre Dame. Equipped with advanced gradient performance and cutting-edge imaging technology, the system enables researchers across disciplines to capture high-resolution images of brain structure and function with unprecedented clarity.
 
 The installation of the Cima.X scanner marks an exciting milestone for the Human Neuroimaging Center, bolstering Notre Dame’s position at the forefront of brain research and human health discovery.
+
+
+# The Magnet Arrives
+
+![](../media/pages/veldman_mri.jpg){fig-align="left"}
+
+**Siemens MAGNETOM Cima.X 3T arrives at Notre Dame!**
+
+_2026-04-02_
+
+See full coverage [here](https://al.nd.edu/news/latest-news/notre-dame-launches-human-neuroimaging-center-to-advance-interdisciplinary-neuroscience-and-insight-into-the-human-mind/){target="_blank"}.
