@@ -907,6 +907,20 @@
     "text": "Front Panel: Jogwheel Control\n\n\n\nJogwheel Diagram\n\n\n\nTable up/inward button\nJog wheel, center position (landmark) move to scan\nMove to home\nTable down/outward button\n\nAdditionally, use “+” to turn alignment light on/off.\nNotes:\n\nUse directional buttons or turn jogwheel to move patients in/out and up/down.\nHorizontal movement speed is faster the farther the wheel is turned.\nPush jogwheel to landmark and move patient in to position for scanning.\n\nTo Position:\n\nMove table up until it is even with the bore.\nTurn on the alignment light by pushing “+” button.\nMove participant in until alignment light is at desired center position.\nTurn off the alignment light by pushing “+” again.\nPush the jogwheel and hold (1 second) until table starts to move to the center of the bore.\nBegin scanning."
   },
   {
+    "objectID": "pages/operate/mri.html#head-32",
+    "href": "pages/operate/mri.html#head-32",
+    "title": "MRI",
+    "section": "Head 32",
+    "text": "Head 32\n\nLimited to head examinations.\nA mirror can be attached so subjects can see out.\n\n\nPositioning the Coil\n\nPosition the coil at the head end of the table making sure that it is at the end stop of the table.\nSimultaneously pull both upper coil releases forward and lift upper coil vertically.\nConnect the plug of the lower coil into coil socket #1.\nPlace a pad on the coil.\nPosition the head of the participant in the lower coil.\nPlace the upper coil so that it locks in place on the lower coil.\nConnect the plug of the upper coil into coil socket #2.\nAlign the laser-light localizer with the center of the region of interest.\nAdvance the table to center.\nStart then measurements."
+  },
+  {
+    "objectID": "pages/operate/mri.html#headneck-64",
+    "href": "pages/operate/mri.html#headneck-64",
+    "title": "MRI",
+    "section": "Head/Neck 64",
+    "text": "Head/Neck 64\n\nCan perform head and/or neck exams.\nCan be used for larger area of coverage than Head 32 coil.\nA mirror can be attached to this coil.\n\n\nPositioning the Coil\n\nThere is a TIM connection at the base of the coil that plugs directly into the socket built into the table. Alignment ridges slide into table grooves and the connection is made when the coil is properly seated.\nUpper part of the coil releases by pulling up on the release lever and sliding back slightly.\nPlace a pad on the coil.\nPosition the participant in the lower coil.\nPlace the upper coil onto the lower coil and slide it forward until it locks.\nConnect upper coil plug into the coil socket #2.\nAlign the laser-light localizer to the center mark of the upper coil.\nAdvance the table to center.\nStart then measurements."
+  },
+  {
     "objectID": "pages/operate/mri.html#exam-screen",
     "href": "pages/operate/mri.html#exam-screen",
     "title": "MRI",
@@ -933,6 +947,55 @@
     "title": "MRI",
     "section": "Troubleshooting",
     "text": "Troubleshooting\nIf the QA does not pass, (it will indicate “failed”) take the following steps:\n\nRerun the QA selecting only that coil.\nBring the table to the “Home” position.\n\nSet the landmark again.\nMove the table to center.\nRerun QA making sure the phantom is positioned correctly.\n\nBring table to “Home” position.\n\nUnplug and then reseat the coil to ensure that it is plugged in properly.\nSet landmark again.\nMove table to center and rerun QA.\n\nIf the QA still fails, inform the MRI technologist who will investigate and then place a service call if necessary."
+  },
+  {
+    "objectID": "pages/operate/mri.html#aliasing",
+    "href": "pages/operate/mri.html#aliasing",
+    "title": "MRI",
+    "section": "Aliasing",
+    "text": "Aliasing\n\nSignal folds across image.\nSource is the FOV is too small or parallel imaging failed.\nIncrease the FOV, reduce acceleration factor swap phase/frequency encoding."
+  },
+  {
+    "objectID": "pages/operate/mri.html#gibbs-ringing-or-truncation",
+    "href": "pages/operate/mri.html#gibbs-ringing-or-truncation",
+    "title": "MRI",
+    "section": "Gibbs Ringing or Truncation",
+    "text": "Gibbs Ringing or Truncation\n\nRipples/ringing at sharp edges.\nDue to Fourier encoding at abrupt signal transitions (such as CSF and spinal cord).\nFilter data, decrease voxel size."
+  },
+  {
+    "objectID": "pages/operate/mri.html#boundary-or-partial-voluming",
+    "href": "pages/operate/mri.html#boundary-or-partial-voluming",
+    "title": "MRI",
+    "section": "Boundary or Partial Voluming",
+    "text": "Boundary or Partial Voluming\n\nArtificial dark lines at tissue boundaries in frequency encoding direction.\nFat and water precess at different frequencies shifting fat signal spatially.\nIncrease receive bandwidth, apply fatsat, or adjust echo time."
+  },
+  {
+    "objectID": "pages/operate/mri.html#motion-and-ghosting",
+    "href": "pages/operate/mri.html#motion-and-ghosting",
+    "title": "MRI",
+    "section": "Motion and Ghosting",
+    "text": "Motion and Ghosting\n\nBlurring or repeated “ghost” copies of moving structures.\nCaused by breathing, heartbeat, blood/CSF flow, peristalsis.\nUse gating, breath holds, flow compensation or swap phase/frequency encoding."
+  },
+  {
+    "objectID": "pages/operate/mri.html#magnetic-susceptibility",
+    "href": "pages/operate/mri.html#magnetic-susceptibility",
+    "title": "MRI",
+    "section": "Magnetic Susceptibility",
+    "text": "Magnetic Susceptibility\n\nSignal voids (black holes), geometric distortion, or bright signal pile-up near interfaces.\nCaused by sharp local magnetic field variations from metal implants, surgical clips, air pockets or blood products.\nUse spin-echo sequences instead of gradient-echo sequences, shorten TE, increase bandwidth or use metal artifact reducing techniques."
+  },
+  {
+    "objectID": "pages/operate/mri.html#zipper",
+    "href": "pages/operate/mri.html#zipper",
+    "title": "MRI",
+    "section": "Zipper",
+    "text": "Zipper\n\nA dashed or straight line running across the image along the frequency encoding direction.\nCaused by external RF leakage or stray simulated echoes.\nReclose scan door tightly, remove unshielded devices."
+  },
+  {
+    "objectID": "pages/operate/mri.html#spike-noise",
+    "href": "pages/operate/mri.html#spike-noise",
+    "title": "MRI",
+    "section": "Spike Noise",
+    "text": "Spike Noise\n\nIntermittent unwanted signal.\nCaused by specific spatial frequency on top of entire image.\nCheck RF hardware for loose connections or broken components. Make sure coils are plugged in and seated correctly."
   },
   {
     "objectID": "pages/operate/stim_control.html",
