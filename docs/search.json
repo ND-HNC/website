@@ -1272,7 +1272,7 @@
     "href": "resources/slides/mri_intro.html#building-emergencies",
     "title": "Notre Dame Human Neuroimaging Center (ND-HNC)",
     "section": "Building Emergencies",
-    "text": "Building Emergencies\n\n\n\n\nFire or Gas Leaks (SOP 302)\nTornado (SOP 303)\nActive Violence (SOP 304)"
+    "text": "Building Emergencies\n\n\n\nFire or Gas Leaks (SOP 302)\nTornado (SOP 303)\nActive Violence (SOP 304)"
   },
   {
     "objectID": "resources/slides/mri_intro.html#what-is-mri",
@@ -1476,6 +1476,20 @@
     "title": "MRI Safety Training, Level 2",
     "section": "Quenching the Magnet, When",
     "text": "Quenching the Magnet, When\nONLY when there is a risk to:\n\nLIFE\nSERIOUS INJURY"
+  },
+  {
+    "objectID": "resources/slides/mri_safety_2.html#spontaneous-quench-what",
+    "href": "resources/slides/mri_safety_2.html#spontaneous-quench-what",
+    "title": "MRI Safety Training, Level 2",
+    "section": "Spontaneous Quench, What",
+    "text": "Spontaneous Quench, What\n\nA quench refers to the sudden loss of superconductivity in part or all of a superconducting magnet. A quench may be initiated by ambient temperature rise, mechanical disturbance, acute cryogen leak, protection system malfunction or a combination of such factors during the steady magnetic field state.\nWhen a spontaneous quench happens on a Siemens MRI magnet – meaning the magnet loses superconductivity on its own with a loud noise and rapid helium boil-off – immediately abort the scan, evacuate everyone from the scan room, close the door, and notify safety/facility contacts and Siemens service."
+  },
+  {
+    "objectID": "resources/slides/mri_safety_2.html#spontaneous-quench-steps",
+    "href": "resources/slides/mri_safety_2.html#spontaneous-quench-steps",
+    "title": "MRI Safety Training, Level 2",
+    "section": "Spontaneous Quench, Steps",
+    "text": "Spontaneous Quench, Steps\n\nImmediate Steps During a Spontaneous Quench\n\nAbort the scan: Stop active scanning right away at the console.\nEvacuate the magnet room: Get the patient and anyone else out quickly. Helium can displace oxygen and cause asphyxiation or cold-gas hazards if venting isn’t complete.\nClose the scan room door: Shut the door behind you as you exit to contain any room pressure or gas issues, unless someone is trapped/pinned and requires immediate rescue.\nDo not press the emergency quench button just because it’s quenching: A spontaneous quench is already happening on its own; intentional quench buttons are reserved for life-threatening emergencies like an uncontainable fire or a person pinned/impaled by a ferromagnetic object.\nReport and monitor: Alert your MR Technologist/facility leadership. The HNC staff will contact Siemens Healthineers service/support so engineers can inspect the magnet and cryogen system."
   },
   {
     "objectID": "resources/slides/mri_safety_2.html#general-guidelines",

@@ -155,8 +155,6 @@ Contact **ND-HNC Staff** to request or reset your 6-digit PIN.
 
 ## Building Emergencies
 
-<!-- TODO: add pics of fire extinguishers, pulls -->
-
 ::::: columns
 :::: {.column width="50%" style="font-size: 65%;"}
 
@@ -169,7 +167,7 @@ Contact **ND-HNC Staff** to request or reset your 6-digit PIN.
 :::: {.column width="50%"}
 ::: {.r-stack}
 
-![](../../media/sops/vfpc_floor0.png){.fragment width="90%"}
+![](../../media/sops/vfpc_floor0.png){.fragment}
 
 ![](../../media/sops/vfpc_rendezvous.png){.fragment .fade-in-then-out width="90%"}
 
