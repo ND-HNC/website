@@ -21,17 +21,22 @@ Storage resources are organized into three distinct tiers based on the data's ac
 | Cold | 250 TB | /goldfs/hnc | Long-term storage srcdata, rawdata, publication files. | Nightly |
 | Scratch | 500 TB | /leadfs/hnc | Temporary workspace for intermediate generation. | **None** |
 
-### Notes
+### Details
 
-1. Scratch is intended only for transient data, do not store critical or irreplaceable files here.
-1. Scratch storage is accessible in two ways:
-    1. After connecting to the login node `epycfe.crc.nd.edu`, or
-    2. When working in a scheduled session on the regular login nodes (`$ qrsh -q long -pe smp 1`).
-1. Compute nodes do not have access to files stored in Cold storage.
+**Cold (/goldfs/hnc):**
 
-## Access
+- Compute (scheduled) nodes to not have access to this partition.
 
-- Contact [Nathan Muncy](people.qmd) after receiving a CRC [account](https://docs.crc.nd.edu/new_user/obtain_account.html).
+**Scratch (/leadfs/hnc):**
+
+- Not intended for project-critical files (no backups).
+- Not accessible from the general login node. Either:
+    1. (Preferred) Connect to login node `epycfe.crc.nd.edu`, or
+    2. From a general login node, start a scheduled session: `$ qrsh -q long -pe smp 1`
+
+**Active (/groups/hnc):**
+
+- Limited, not intended for intermediate or archival data storage.
 
 ## Usage {#ssec:usage}
 
@@ -116,13 +121,24 @@ digraph NDHNC_Data_Flow {
 }
 ```
 
-### Dataflow Description
+**Dataflow Description:**
+
 1. Cold storage (blue) provides a secure location for organized (e.g. [BIDS](https://bids-specification.readthedocs.io/en/stable/)) original data.
 1. Data is transferred to Scratch (red) for preprocessing and modelling.
     - Unused intermediates are purged.
     - Long-term storage of complicated intermediates are managed locally (gray).
 1. Final results are transferred to Active storage (green) for manuscript generation.
 1. Upon publication, files in Active storage are transferred to Cold Storage.
+
+
+## Monitoring
+
+- Quickly index Cold and Scratch directories: `$ pan_du -z -s -a -t 10 /path/to/dir`
+- Active storage details are available at [ondemand.crc.nd.edu](ondemand.crc.nd.edu):
+
+    - Files > Group Directory Usage
+    - Group name: hnc
+    - (Cold and Scratch may be added in the future)
 
 
 ## Organization
@@ -142,3 +158,8 @@ groups
 ```
 
 Additionally, it will be useful to set a [umask](https://linuxize.com/post/umask-command-in-linux/){target="_blank"} to ensure that data is accessible only by the intended individuals.
+
+
+## Access
+
+- Contact [Nathan Muncy](people.qmd) after receiving a CRC [account](https://docs.crc.nd.edu/new_user/obtain_account.html).

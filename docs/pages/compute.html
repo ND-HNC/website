@@ -221,10 +221,20 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#crc-priority-nodes" id="toc-crc-priority-nodes" class="nav-link" data-scroll-target="#crc-priority-nodes">CRC Priority Nodes</a>
+  <ul class="collapse">
+  <li><a href="#usage" id="toc-usage" class="nav-link" data-scroll-target="#usage">Usage</a></li>
+  <li><a href="#allocation" id="toc-allocation" class="nav-link" data-scroll-target="#allocation">Allocation</a></li>
+  </ul></li>
+  <li><a href="#workstations" id="toc-workstations" class="nav-link" data-scroll-target="#workstations">Workstations</a>
+  <ul class="collapse">
+  <li><a href="#usage-1" id="toc-usage-1" class="nav-link" data-scroll-target="#usage-1">Usage</a></li>
+  </ul></li>
+  <li><a href="#hnc-rack" id="toc-hnc-rack" class="nav-link" data-scroll-target="#hnc-rack">HNC Rack</a>
+  <ul class="collapse">
+  <li><a href="#usage-2" id="toc-usage-2" class="nav-link" data-scroll-target="#usage-2">Usage</a></li>
+  </ul></li>
   <li><a href="#access" id="toc-access" class="nav-link" data-scroll-target="#access">Access</a></li>
-  <li><a href="#local-workstations" id="toc-local-workstations" class="nav-link" data-scroll-target="#local-workstations">Local Workstations</a></li>
-  <li><a href="#dedicated-server" id="toc-dedicated-server" class="nav-link" data-scroll-target="#dedicated-server">Dedicated Server</a></li>
-  <li><a href="#hpc-cluster" id="toc-hpc-cluster" class="nav-link" data-scroll-target="#hpc-cluster">HPC Cluster</a></li>
   </ul>
 </nav>
     </div>
@@ -271,43 +281,121 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Local Workstations</td>
-<td>ND-HNC B30</td>
-<td>Dell Pro Max Linux Towers, <br>Mac Studios</td>
-<td>Sandbox testing, single-subject processing, pipeline development.</td>
-</tr>
-<tr class="even">
-<td>Dedicated Server</td>
-<td>vfpc-mri-rh-l01.campus.nd.edu</td>
-<td>Dell Rack (56-core Intel Xeon, 256GB RAM, 4TB Storage)</td>
-<td>Resource-intensive local processing, multi-subject parallel tasks.</td>
-</tr>
-<tr class="odd">
 <td>HPC Cluster</td>
 <td><a href="https://docs.crc.nd.edu/">CRC</a></td>
 <td>1280 Priority-Access CPUs</td>
 <td>Large-scale datasets, massive parallelization, complex modeling.</td>
 </tr>
+<tr class="even">
+<td>Workstations</td>
+<td>ND-HNC B30</td>
+<td>Dell Pro Max Linux Towers, <br>Mac Studios</td>
+<td>Sandbox testing, single-subject processing, pipeline development.</td>
+</tr>
+<tr class="odd">
+<td>HNC Rack</td>
+<td>vfpc-mri-rh-l01.campus.nd.edu</td>
+<td>Dell Rack (56-core Intel Xeon, 256GB RAM, 4TB Storage)</td>
+<td>Resource-intensive local processing, multi-subject parallel tasks.</td>
+</tr>
 </tbody>
 </table>
+</section>
+<section id="crc-priority-nodes" class="level2">
+<h2 class="anchored" data-anchor-id="crc-priority-nodes">CRC Priority Nodes</h2>
+<p>To support large-scale studies, advanced machine learning applications, and complex network modeling the ND-HNC leverages the power of the university’s broader compute infrastructure. We purchased 1,280 dedicated CPUs for the Notre Dame Center for Research Computing (<a href="https://crc.nd.edu/">CRC</a>) cluster, granting members of our group priority access. These resources facilitate massive parallelization, enabling our community to scale their analyses for large datasets or complex worfklows.</p>
+<section id="usage" class="level3">
+<h3 class="anchored" data-anchor-id="usage">Usage</h3>
+<p>For accounts belonging to the <code>hnc</code> group:</p>
+<ul>
+<li><code>#$ -q long</code>: Attempt to run on priority nodes first, then general access.</li>
+<li><code>#$ -q long@@hnc, long@@crc_d32cepyc</code>: Same as above.</li>
+<li><code>#$ -q long@@hnc</code>: Only run on HNC nodes.</li>
+</ul>
+</section>
+<section id="allocation" class="level3">
+<h3 class="anchored" data-anchor-id="allocation">Allocation</h3>
+<ol type="1">
+<li>HNC priority nodes can allocate a maximum of <strong>160 CPUs per job</strong> (general nodes are limited to <strong>64 CPUs</strong>).</li>
+<li>Please let the HNC group know (perhaps via Slack) if you intend to use a large portion of HNC nodes.</li>
+</ol>
+</section>
+</section>
+<section id="workstations" class="level2">
+<h2 class="anchored" data-anchor-id="workstations">Workstations</h2>
+<p>The ND-HNC provides a compute room (B30) populated with high-performance local workstations for MRI researchers. This helps avoid startup issues of hardware acquisition and software installations, and removes the overhead of cluster computing when processing data for only a few subjects. These workstations also support code development and sandbox testing of pipelines before their deployment on the cluster.</p>
+<section id="usage-1" class="level3">
+<h3 class="anchored" data-anchor-id="usage-1">Usage</h3>
+<p>Workstations are free to use and priority is given to scheduled time.</p>
+<style>
+  /* Forces the scheduling button popup/iframe wrapper background to solid white */
+  .calendar-scheduling-button,
+  iframe[src*="calendar.google.com"] {
+    background-color: #ffffff !important;
+  }
+</style>
+<link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+<script src="https://calendar.google.com/calendar/scheduling-button-script.js" async=""></script>
+<!-- Mac Studio -->
+<script>
+(function() {
+  var target = document.currentScript;
+  window.addEventListener('load', function() {
+    calendar.schedulingButton.load({
+      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ11IXRquQfoqutYUjNZkh3tbpX8_KbfgW6kOgsmDp42VWig79SZ9liNwnsnSL1BKYhiRA6OR027?gv=true',
+      color: '#003087',
+      label: "Book Mac Studio",
+      target,
+    });
+  });
+})();
+</script>
+<!-- end Google Calendar Appointment Scheduling -->
+<!-- Dell -->
+<script>
+(function() {
+  var target = document.currentScript;
+  window.addEventListener('load', function() {
+    calendar.schedulingButton.load({
+      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1Z4B91E3Lgayy37IRkv546dR3b9jX75VJeDgijBwBx1716MHU_wHhATDxz1qVzLZkzr4UBxIeJ?gv=true',
+      color: '#003087',
+      label: "Book Dell Tower",
+      target,
+    });
+  });
+})();
+</script>
+<!-- end Google Calendar Appointment Scheduling -->
+</section>
+</section>
+<section id="hnc-rack" class="level2">
+<h2 class="anchored" data-anchor-id="hnc-rack">HNC Rack</h2>
+<p>For resource-intensive processes that exceed standard desktop capabilities, the ND-HNC features a dedicated Dell rack server. This centralized, high-capacity machine is equipped with an Intel Xeon Gold 6330 CPU (56 cores @ 2.00GHz), 256GB of RAM, and 4TB of high-speed local storage. This is ideal for multi-subject parallel preprocessing or running intensive local pipelines that require substantial memory and multi-core processing.</p>
+<section id="usage-2" class="level3">
+<h3 class="anchored" data-anchor-id="usage-2">Usage</h3>
+<p>Workstations are free to use and priority is given to scheduled time.</p>
+<!-- Google Calendar Appointment Scheduling begin -->
+<script>
+(function() {
+  var target = document.currentScript;
+  window.addEventListener('load', function() {
+    calendar.schedulingButton.load({
+      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1PGbKBylYlraN6pQdW0YJCR20P-NG8gJScRw7L2Hhg9LqrzJ1BkkP2Ya3_ZweGUrp9-pRW5tv7?gv=true',
+      color: '#003087',
+      label: "Book Rack",
+      target,
+    });
+  });
+})();
+</script>
+<!-- end Google Calendar Appointment Scheduling -->
+</section>
 </section>
 <section id="access" class="level2">
 <h2 class="anchored" data-anchor-id="access">Access</h2>
 <ul>
 <li>Contact <a href="../pages/people.html">Nathan Muncy</a>. HPC resources also require a CRC <a href="https://docs.crc.nd.edu/new_user/obtain_account.html">account</a>.</li>
 </ul>
-</section>
-<section id="local-workstations" class="level2">
-<h2 class="anchored" data-anchor-id="local-workstations">Local Workstations</h2>
-<p>The ND-HNC provides a compute room (B30) populated with high-performance local workstations for MRI researchers. This helps avoid startup issues of hardware acquisition and software installations, and removes the overhead of cluster computing when processing data for only a few subjects. These workstations also support code development and sandbox testing of pipelines before their deployment on the cluster.</p>
-</section>
-<section id="dedicated-server" class="level2">
-<h2 class="anchored" data-anchor-id="dedicated-server">Dedicated Server</h2>
-<p>For resource-intensive processes that exceed standard desktop capabilities, the ND-HNC features a dedicated Dell rack server. This centralized, high-capacity machine is equipped with an Intel Xeon Gold 6330 CPU (56 cores @ 2.00GHz), 256GB of RAM, and 4TB of high-speed local storage. This is ideal for multi-subject parallel preprocessing or running intensive local pipelines that require substantial memory and multi-core processing.</p>
-</section>
-<section id="hpc-cluster" class="level2">
-<h2 class="anchored" data-anchor-id="hpc-cluster">HPC Cluster</h2>
-<p>To support large-scale studies, advanced machine learning applications, and complex network modeling the ND-HNC leverages the power of the university’s broader compute infrastructure. We have purchased 1,280 dedicated CPUs for the Notre Dame Center for Research Computing (<a href="https://crc.nd.edu/">CRC</a>) cluster, granting members of our group priority access. These resources facilitate massive parallelization, enabling our community to scale their analyses for large datasets or complex worfklows.</p>
 
 
 </section>
