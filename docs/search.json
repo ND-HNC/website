@@ -596,7 +596,37 @@
     "href": "pages/compute.html#overview",
     "title": "Compute",
     "section": "Overview",
-    "text": "Overview\nThe Notre Dame Human Neuroimaging Center (ND-HNC) provides computational resources to support a wide spectrum of neuroimaging analyses. Our resources are structured into three levels to accommodate everything from initial data exploration and single-subject processing to intensive, large-scale group analyses.\n\n\n\nResource Type\nLocation\nHardware\nPrimary Purpose\n\n\n\n\nLocal Workstations\nND-HNC B30\nDell Pro Max Linux Towers, Mac Studios\nSandbox testing, single-subject processing, pipeline development.\n\n\nDedicated Server\nvfpc-mri-rh-l01.campus.nd.edu\nDell Rack (56-core Intel Xeon, 256GB RAM, 4TB Storage)\nResource-intensive local processing, multi-subject parallel tasks.\n\n\nHPC Cluster\nCRC\n1280 Priority-Access CPUs\nLarge-scale datasets, massive parallelization, complex modeling.",
+    "text": "Overview\nThe Notre Dame Human Neuroimaging Center (ND-HNC) provides computational resources to support a wide spectrum of neuroimaging analyses. Our resources are structured into three levels to accommodate everything from initial data exploration and single-subject processing to intensive, large-scale group analyses.\n\n\n\nResource Type\nLocation\nHardware\nPrimary Purpose\n\n\n\n\nHPC Cluster\nCRC\n1280 Priority-Access CPUs\nLarge-scale datasets, massive parallelization, complex modeling.\n\n\nWorkstations\nND-HNC B30\nDell Pro Max Linux Towers, Mac Studios\nSandbox testing, single-subject processing, pipeline development.\n\n\nHNC Rack\nvfpc-mri-rh-l01.campus.nd.edu\nDell Rack (56-core Intel Xeon, 256GB RAM, 4TB Storage)\nResource-intensive local processing, multi-subject parallel tasks.",
+    "crumbs": [
+      "Compute"
+    ]
+  },
+  {
+    "objectID": "pages/compute.html#crc-priority-nodes",
+    "href": "pages/compute.html#crc-priority-nodes",
+    "title": "Compute",
+    "section": "CRC Priority Nodes",
+    "text": "CRC Priority Nodes\nTo support large-scale studies, advanced machine learning applications, and complex network modeling the ND-HNC leverages the power of the university’s broader compute infrastructure. We purchased 1,280 dedicated CPUs for the Notre Dame Center for Research Computing (CRC) cluster, granting members of our group priority access. These resources facilitate massive parallelization, enabling our community to scale their analyses for large datasets or complex worfklows.\n\nUsage\nFor accounts belonging to the hnc group:\n\n#$ -q long: Attempt to run on priority nodes first, then general access.\n#$ -q long@@hnc, long@@crc_d32cepyc: Same as above.\n#$ -q long@@hnc: Only run on HNC nodes.\n\n\n\nAllocation\n\nHNC priority nodes can allocate a maximum of 160 CPUs per job (general nodes are limited to 64 CPUs).\nPlease let the HNC group know (perhaps via Slack) if you intend to use a large portion of HNC nodes.",
+    "crumbs": [
+      "Compute"
+    ]
+  },
+  {
+    "objectID": "pages/compute.html#workstations",
+    "href": "pages/compute.html#workstations",
+    "title": "Compute",
+    "section": "Workstations",
+    "text": "Workstations\nThe ND-HNC provides a compute room (B30) populated with high-performance local workstations for MRI researchers. This helps avoid startup issues of hardware acquisition and software installations, and removes the overhead of cluster computing when processing data for only a few subjects. These workstations also support code development and sandbox testing of pipelines before their deployment on the cluster.\n\nUsage\nWorkstations are free to use and priority is given to scheduled time.",
+    "crumbs": [
+      "Compute"
+    ]
+  },
+  {
+    "objectID": "pages/compute.html#hnc-rack",
+    "href": "pages/compute.html#hnc-rack",
+    "title": "Compute",
+    "section": "HNC Rack",
+    "text": "HNC Rack\nFor resource-intensive processes that exceed standard desktop capabilities, the ND-HNC features a dedicated Dell rack server. This centralized, high-capacity machine is equipped with an Intel Xeon Gold 6330 CPU (56 cores @ 2.00GHz), 256GB of RAM, and 4TB of high-speed local storage. This is ideal for multi-subject parallel preprocessing or running intensive local pipelines that require substantial memory and multi-core processing.\n\nUsage\nWorkstations are free to use and priority is given to scheduled time.",
     "crumbs": [
       "Compute"
     ]
@@ -607,36 +637,6 @@
     "title": "Compute",
     "section": "Access",
     "text": "Access\n\nContact Nathan Muncy. HPC resources also require a CRC account.",
-    "crumbs": [
-      "Compute"
-    ]
-  },
-  {
-    "objectID": "pages/compute.html#local-workstations",
-    "href": "pages/compute.html#local-workstations",
-    "title": "Compute",
-    "section": "Local Workstations",
-    "text": "Local Workstations\nThe ND-HNC provides a compute room (B30) populated with high-performance local workstations for MRI researchers. This helps avoid startup issues of hardware acquisition and software installations, and removes the overhead of cluster computing when processing data for only a few subjects. These workstations also support code development and sandbox testing of pipelines before their deployment on the cluster.",
-    "crumbs": [
-      "Compute"
-    ]
-  },
-  {
-    "objectID": "pages/compute.html#dedicated-server",
-    "href": "pages/compute.html#dedicated-server",
-    "title": "Compute",
-    "section": "Dedicated Server",
-    "text": "Dedicated Server\nFor resource-intensive processes that exceed standard desktop capabilities, the ND-HNC features a dedicated Dell rack server. This centralized, high-capacity machine is equipped with an Intel Xeon Gold 6330 CPU (56 cores @ 2.00GHz), 256GB of RAM, and 4TB of high-speed local storage. This is ideal for multi-subject parallel preprocessing or running intensive local pipelines that require substantial memory and multi-core processing.",
-    "crumbs": [
-      "Compute"
-    ]
-  },
-  {
-    "objectID": "pages/compute.html#hpc-cluster",
-    "href": "pages/compute.html#hpc-cluster",
-    "title": "Compute",
-    "section": "HPC Cluster",
-    "text": "HPC Cluster\nTo support large-scale studies, advanced machine learning applications, and complex network modeling the ND-HNC leverages the power of the university’s broader compute infrastructure. We have purchased 1,280 dedicated CPUs for the Notre Dame Center for Research Computing (CRC) cluster, granting members of our group priority access. These resources facilitate massive parallelization, enabling our community to scale their analyses for large datasets or complex worfklows.",
     "crumbs": [
       "Compute"
     ]
@@ -1197,17 +1197,7 @@
     "href": "pages/storage.html#storage-tiers",
     "title": "Storage",
     "section": "Storage Tiers",
-    "text": "Storage Tiers\nStorage resources are organized into three distinct tiers based on the data’s activity level and backup requirements:\n\n\n\n\n\n\n\n\n\n\nStorage Tier\nTotal Capacity\nMount Location\nPrimary Purpose\nBackup Policy\n\n\n\n\nActive\n50 TB\n/groups/hnc\nIntermediate storage of publication-critical files.\nNightly\n\n\nCold\n250 TB\n/goldfs/hnc\nLong-term storage srcdata, rawdata, publication files.\nNightly\n\n\nScratch\n500 TB\n/leadfs/hnc\nTemporary workspace for intermediate generation.\nNone\n\n\n\n\nNotes\n\nScratch is intended only for transient data, do not store critical or irreplaceable files here.\nScratch storage is accessible in two ways:\n\nAfter connecting to the login node epycfe.crc.nd.edu, or\nWhen working in a scheduled session on the regular login nodes ($ qrsh -q long -pe smp 1).\n\nCompute nodes do not have access to files stored in Cold storage.",
-    "crumbs": [
-      "Storage"
-    ]
-  },
-  {
-    "objectID": "pages/storage.html#access",
-    "href": "pages/storage.html#access",
-    "title": "Storage",
-    "section": "Access",
-    "text": "Access\n\nContact Nathan Muncy after receiving a CRC account.",
+    "text": "Storage Tiers\nStorage resources are organized into three distinct tiers based on the data’s activity level and backup requirements:\n\n\n\n\n\n\n\n\n\n\nStorage Tier\nTotal Capacity\nMount Location\nPrimary Purpose\nBackup Policy\n\n\n\n\nActive\n50 TB\n/groups/hnc\nIntermediate storage of publication-critical files.\nNightly\n\n\nCold\n250 TB\n/goldfs/hnc\nLong-term storage srcdata, rawdata, publication files.\nNightly\n\n\nScratch\n500 TB\n/leadfs/hnc\nTemporary workspace for intermediate generation.\nNone\n\n\n\n\nDetails\nCold (/goldfs/hnc):\n\nCompute (scheduled) nodes to not have access to this partition.\n\nScratch (/leadfs/hnc):\n\nNot intended for project-critical files (no backups).\nNot accessible from the general login node. Either:\n\n(Preferred) Connect to login node epycfe.crc.nd.edu, or\nFrom a general login node, start a scheduled session: $ qrsh -q long -pe smp 1\n\n\nActive (/groups/hnc):\n\nLimited, not intended for intermediate or archival data storage.",
     "crumbs": [
       "Storage"
     ]
@@ -1217,7 +1207,17 @@
     "href": "pages/storage.html#ssec:usage",
     "title": "Storage",
     "section": "Usage",
-    "text": "Usage\nUsing storage tiers for their intended use is critical when multiple users are sharing common resources. Instead of dividing available resources across all ND-HNC affiliated labs, we currently allow all users to access these resources. Such an approach:\n\nensures there is sufficient capacity to support large projects (e.g. HCP data),\nsupports multiple projects at various stages of completion, and\nrequires active data management and coordination among the ND-HNC group.\n\nWhile these storage resources provide ample space for well-managed projects, they are nevertheless finite. To ensure these resources remain available to the entire group, coordinate with Nathan Muncy directly if your lab intends to use more than 5TB Active, 25TB Cold, and/or 50TB Scratch storage. As projects progress from data collection to publication, reference the graphic below for data migration and appropriate storage tier usage:\n\n\n\n\n\n\n\nNDHNC_Data_Flow\n\n\ncluster_tier2\n\nCold Storage\n(250 TB, Nightly Backups)\n\n\ncluster_tier3\n\nScratch Workspace\n(500 TB, NO BACKUPS)\n\n\ncluster_local\n\nLocal Storage\n\n\ncluster_tier1\n\nActive Storage\n(50 TB, Nightly Backups)\n\n\n\ntier2_raw\n\nOriginal Data:\n- srcdata DICOM\n- rawdata NIfTI\n- Assessment metrics\n- Task responses\n\n\n\ntier3_proc\n\nIntermediate Data:\n- Preprocessing\n- Subject models\n- Group models\n\n\n\ntier2_raw-&gt;tier3_proc\n\n\n Transfer for\n analysis\n\n\n\ntier2_archive\n\nLong-Term Archive:\n- Project code\n- Final dataframes\n- Statistical output\n- Figures\n\n\n\ntier3_trash\n\nPurge / Delete\n\n\n\ntier3_proc-&gt;tier3_trash\n\n\n Removed when\n unused\n\n\n\nlocal_store\n\nComplicated Data:\n- Difficult generation\n- Long runtime\n\n\n\ntier3_proc-&gt;local_store\n\n\n\n Manage large\n data footprints\n\n\n\ntier1_active\n\nFinal Data:\n- Statistical Maps\n- Figures\n\n\n\ntier3_proc-&gt;tier1_active\n\n\n Results\n (pre-publication)\n\n\n\ntier1_active-&gt;tier2_archive\n\n\n Paper accepted:\n Archive final data\n\n\n\n\n\n\n\n\n\nDataflow Description\n\nCold storage (blue) provides a secure location for organized (e.g. BIDS) original data.\nData is transferred to Scratch (red) for preprocessing and modelling.\n\nUnused intermediates are purged.\nLong-term storage of complicated intermediates are managed locally (gray).\n\nFinal results are transferred to Active storage (green) for manuscript generation.\nUpon publication, files in Active storage are transferred to Cold Storage.",
+    "text": "Usage\nUsing storage tiers for their intended use is critical when multiple users are sharing common resources. Instead of dividing available resources across all ND-HNC affiliated labs, we currently allow all users to access these resources. Such an approach:\n\nensures there is sufficient capacity to support large projects (e.g. HCP data),\nsupports multiple projects at various stages of completion, and\nrequires active data management and coordination among the ND-HNC group.\n\nWhile these storage resources provide ample space for well-managed projects, they are nevertheless finite. To ensure these resources remain available to the entire group, coordinate with Nathan Muncy directly if your lab intends to use more than 5TB Active, 25TB Cold, and/or 50TB Scratch storage. As projects progress from data collection to publication, reference the graphic below for data migration and appropriate storage tier usage:\n\n\n\n\n\n\n\nNDHNC_Data_Flow\n\n\ncluster_tier2\n\nCold Storage\n(250 TB, Nightly Backups)\n\n\ncluster_tier3\n\nScratch Workspace\n(500 TB, NO BACKUPS)\n\n\ncluster_local\n\nLocal Storage\n\n\ncluster_tier1\n\nActive Storage\n(50 TB, Nightly Backups)\n\n\n\ntier2_raw\n\nOriginal Data:\n- srcdata DICOM\n- rawdata NIfTI\n- Assessment metrics\n- Task responses\n\n\n\ntier3_proc\n\nIntermediate Data:\n- Preprocessing\n- Subject models\n- Group models\n\n\n\ntier2_raw-&gt;tier3_proc\n\n\n Transfer for\n analysis\n\n\n\ntier2_archive\n\nLong-Term Archive:\n- Project code\n- Final dataframes\n- Statistical output\n- Figures\n\n\n\ntier3_trash\n\nPurge / Delete\n\n\n\ntier3_proc-&gt;tier3_trash\n\n\n Removed when\n unused\n\n\n\nlocal_store\n\nComplicated Data:\n- Difficult generation\n- Long runtime\n\n\n\ntier3_proc-&gt;local_store\n\n\n\n Manage large\n data footprints\n\n\n\ntier1_active\n\nFinal Data:\n- Statistical Maps\n- Figures\n\n\n\ntier3_proc-&gt;tier1_active\n\n\n Results\n (pre-publication)\n\n\n\ntier1_active-&gt;tier2_archive\n\n\n Paper accepted:\n Archive final data\n\n\n\n\n\n\n\n\nDataflow Description:\n\nCold storage (blue) provides a secure location for organized (e.g. BIDS) original data.\nData is transferred to Scratch (red) for preprocessing and modelling.\n\nUnused intermediates are purged.\nLong-term storage of complicated intermediates are managed locally (gray).\n\nFinal results are transferred to Active storage (green) for manuscript generation.\nUpon publication, files in Active storage are transferred to Cold Storage.",
+    "crumbs": [
+      "Storage"
+    ]
+  },
+  {
+    "objectID": "pages/storage.html#monitoring",
+    "href": "pages/storage.html#monitoring",
+    "title": "Storage",
+    "section": "Monitoring",
+    "text": "Monitoring\n\nQuickly index Cold and Scratch directories: $ pan_du -z -s -a -t 10 /path/to/dir\nActive storage details are available at ondemand.crc.nd.edu:\n\nFiles &gt; Group Directory Usage\nGroup name: hnc\n(Cold and Scratch may be added in the future)",
     "crumbs": [
       "Storage"
     ]
@@ -1228,6 +1228,16 @@
     "title": "Storage",
     "section": "Organization",
     "text": "Organization\nLabs should organize their data within a PI directory at each storage location. For instance, Active storage would have the following structure:\ngroups\n└── hnc\n    ├── barbey\n    ├── forest\n    ├── jdu\n    └── muncy\n        ├── proj_a\n        ├── proj_b\n        └── proj_c\nAdditionally, it will be useful to set a umask to ensure that data is accessible only by the intended individuals.",
+    "crumbs": [
+      "Storage"
+    ]
+  },
+  {
+    "objectID": "pages/storage.html#access",
+    "href": "pages/storage.html#access",
+    "title": "Storage",
+    "section": "Access",
+    "text": "Access\n\nContact Nathan Muncy after receiving a CRC account.",
     "crumbs": [
       "Storage"
     ]
@@ -1272,7 +1282,7 @@
     "href": "resources/slides/mri_intro.html#building-emergencies",
     "title": "Notre Dame Human Neuroimaging Center (ND-HNC)",
     "section": "Building Emergencies",
-    "text": "Building Emergencies\n\n\n\n\nFire or Gas Leaks (SOP 302)\nTornado (SOP 303)\nActive Violence (SOP 304)"
+    "text": "Building Emergencies\n\n\n\nFire or Gas Leaks (SOP 302)\nTornado (SOP 303)\nActive Violence (SOP 304)"
   },
   {
     "objectID": "resources/slides/mri_intro.html#what-is-mri",
@@ -1476,6 +1486,20 @@
     "title": "MRI Safety Training, Level 2",
     "section": "Quenching the Magnet, When",
     "text": "Quenching the Magnet, When\nONLY when there is a risk to:\n\nLIFE\nSERIOUS INJURY"
+  },
+  {
+    "objectID": "resources/slides/mri_safety_2.html#spontaneous-quench-what",
+    "href": "resources/slides/mri_safety_2.html#spontaneous-quench-what",
+    "title": "MRI Safety Training, Level 2",
+    "section": "Spontaneous Quench, What",
+    "text": "Spontaneous Quench, What\n\nA quench refers to the sudden loss of superconductivity in part or all of a superconducting magnet. A quench may be initiated by ambient temperature rise, mechanical disturbance, acute cryogen leak, protection system malfunction or a combination of such factors during the steady magnetic field state.\nWhen a spontaneous quench happens on a Siemens MRI magnet – meaning the magnet loses superconductivity on its own with a loud noise and rapid helium boil-off – immediately abort the scan, evacuate everyone from the scan room, close the door, and notify safety/facility contacts and Siemens service."
+  },
+  {
+    "objectID": "resources/slides/mri_safety_2.html#spontaneous-quench-steps",
+    "href": "resources/slides/mri_safety_2.html#spontaneous-quench-steps",
+    "title": "MRI Safety Training, Level 2",
+    "section": "Spontaneous Quench, Steps",
+    "text": "Spontaneous Quench, Steps\n\nImmediate Steps During a Spontaneous Quench\n\nAbort the scan: Stop active scanning right away at the console.\nEvacuate the magnet room: Get the patient and anyone else out quickly. Helium can displace oxygen and cause asphyxiation or cold-gas hazards if venting isn’t complete.\nClose the scan room door: Shut the door behind you as you exit to contain any room pressure or gas issues, unless someone is trapped/pinned and requires immediate rescue.\nDo not press the emergency quench button just because it’s quenching: A spontaneous quench is already happening on its own; intentional quench buttons are reserved for life-threatening emergencies like an uncontainable fire or a person pinned/impaled by a ferromagnetic object.\nReport and monitor: Alert your MR Technologist/facility leadership. The HNC staff will contact Siemens Healthineers service/support so engineers can inspect the magnet and cryogen system."
   },
   {
     "objectID": "resources/slides/mri_safety_2.html#general-guidelines",

@@ -432,6 +432,29 @@ Quenching the magnet is the deactivation of the magnetic field of the MRI
 - [SERIOUS INJURY]{style="color: red;"}
 
 
+---
+
+## Spontaneous Quench, What
+
+::: {style="font-size: 65%;"}
+A **quench** refers to the sudden loss of superconductivity in part or all of a superconducting magnet. A quench may be initiated by ambient temperature rise, mechanical disturbance, acute cryogen leak, protection system malfunction or a combination of such factors during the steady magnetic field state.
+
+When a **spontaneous quench** happens on a Siemens MRI magnet -- *meaning the magnet loses superconductivity on its own with a loud noise and rapid helium boil-off* -- immediately abort the scan, evacuate everyone from the scan room, close the door, and notify safety/facility contacts and Siemens service.
+
+:::
+
+## Spontaneous Quench, Steps
+
+::: {style="font-size: 65%;"}
+**Immediate Steps During a Spontaneous Quench**
+
+- **Abort the scan:** Stop active scanning right away at the console.
+- **Evacuate the magnet room:** Get the patient and anyone else out quickly. Helium can displace oxygen and cause asphyxiation or cold-gas hazards if venting isn't complete.
+- **Close the scan room door:** Shut the door behind you as you exit to contain any room pressure or gas issues, unless someone is trapped/pinned and requires immediate rescue.
+- **Do not press the emergency quench button just because it's quenching**: A spontaneous quench is already happening on its own; intentional quench buttons are reserved for life-threatening emergencies like an uncontainable fire or a person pinned/impaled by a ferromagnetic object.
+- **Report and monitor:** Alert your MR Technologist/facility leadership. The HNC staff will contact Siemens Healthineers service/support so engineers can inspect the magnet and cryogen system.
+:::
+
 # Emergency Response
 
 ## General Guidelines

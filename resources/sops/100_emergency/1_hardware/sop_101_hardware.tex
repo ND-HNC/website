@@ -88,7 +88,7 @@
 \renewcommand{\headrulewidth}{0pt}
 
 % Format footer
-\fancyfoot[L]{v.1.0.0}
+\fancyfoot[L]{v.1.1.0}
 \fancyfoot[C]{\thepage}
 \fancyfoot[R]{\textbf{ND-HNC SOP: 101}}
 
@@ -278,7 +278,7 @@ Plumbing failure or severe storms may result in flooding and electrical disrupti
 \subsection{O2 Sensor: Alarm sounds.}
 \label{ssec:oxygen}
 
-A magnetic quench or smoke in the Magnet Room may trigger the oxygen sensor (Fig \ref{fig:button-wall-mag}, B; Fig. \ref{fig:oxygen}).
+A magnetic quench or smoke in the Magnet Room may displace oxygen. In such an event, the continuous oxygen monitoring system will detect a decrease in oxygen percentage (typically around 21$\%$) and alarm (Fig \ref{fig:button-wall-mag}, B; Fig. \ref{fig:oxygen}).
 
 \begin{enumerate}
 	\item Follow the relevant Gas (SOP 101.\ref{ssec:gas}) or Fire, Smoke (SOP 101.\ref{ssec:fire}) protocol.
@@ -350,6 +350,25 @@ The Control Room door is controlled by an Electronic Lock and will not open unle
 \end{enumerate}
 
 
+% Spontaneous Quench
+\subsection{Spontaneous Quench}
+\label{ssec:spont-quench}
+
+Rarely, a spontaneous quench can occur due to known natural causes including: ice content, thermal instabilities, and mechanical stress release. When such an event occurs it is typically classified as a Persistent Mode Quench.
+
+\begin{enumerate}
+	\item If a Visitor is in the scanner, remove them immediately.
+	\item Verify that the helium successfully vented:
+	\begin{itemize}
+		\item No clouding (SOP 101.\ref{ssec:gas}).
+		\item O2 sensor reads normally (SOP 101.\ref{ssec:oxygen}).
+		\item If the helium did not vent successfully, follow SOP 101.\ref{ssec:gas}.
+	\end{itemize}
+	\item Call any MRI staff. MRI staff call Richard Vega.
+	\item Record issue in ND-HNC Form LG01: Hardware Issues.
+\end{enumerate}
+
+
 \section{Figures}
 
 % EPO Pic, magnet
@@ -403,8 +422,8 @@ The Control Room door is controlled by an Electronic Lock and will not open unle
 % Alarms
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.7\textwidth]{vfpc_floor0.png}
-	\caption{ND-HNC location of fire extinguishers (E1-5), alarm pulls (P1-4), and tornado shelters (T1-2). Crossed extinguisher indicates extinguisher does not exist in location.}
+	\includegraphics[width=\textwidth]{vfpc_floor0.png}
+	\caption{ND-HNC location of fire extinguishers, alarm pulls, tornado shelters, and first aid station.}
 	\label{fig:vfpc-floor0}
 \end{figure}
 
@@ -434,6 +453,8 @@ The Control Room door is controlled by an Electronic Lock and will not open unle
 \textbf{Version} & \textbf{Date} & \textbf{Description of Changes} & \textbf{Author} \\
 \midrule
 1.0.0 & 2026-10-05 & Initial draft and publication of SOP. & N. Muncy \\
+\hline
+1.1.0 & 2026-12-10 & Added 5.9, edited 5.4 and Fig. \ref{fig:vfpc-floor0}. & N. Muncy \\
 
 \bottomrule
 \end{tabularx}

@@ -223,14 +223,12 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#storage-tiers" id="toc-storage-tiers" class="nav-link" data-scroll-target="#storage-tiers">Storage Tiers</a>
   <ul class="collapse">
-  <li><a href="#notes" id="toc-notes" class="nav-link" data-scroll-target="#notes">Notes</a></li>
+  <li><a href="#details" id="toc-details" class="nav-link" data-scroll-target="#details">Details</a></li>
   </ul></li>
-  <li><a href="#access" id="toc-access" class="nav-link" data-scroll-target="#access">Access</a></li>
-  <li><a href="#ssec:usage" id="toc-ssec:usage" class="nav-link" data-scroll-target="#ssec\:usage">Usage</a>
-  <ul class="collapse">
-  <li><a href="#dataflow-description" id="toc-dataflow-description" class="nav-link" data-scroll-target="#dataflow-description">Dataflow Description</a></li>
-  </ul></li>
+  <li><a href="#ssec:usage" id="toc-ssec:usage" class="nav-link" data-scroll-target="#ssec\:usage">Usage</a></li>
+  <li><a href="#monitoring" id="toc-monitoring" class="nav-link" data-scroll-target="#monitoring">Monitoring</a></li>
   <li><a href="#organization" id="toc-organization" class="nav-link" data-scroll-target="#organization">Organization</a></li>
+  <li><a href="#access" id="toc-access" class="nav-link" data-scroll-target="#access">Access</a></li>
   </ul>
 </nav>
     </div>
@@ -311,24 +309,26 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<section id="notes" class="level3">
-<h3 class="anchored" data-anchor-id="notes">Notes</h3>
-<ol type="1">
-<li>Scratch is intended only for transient data, do not store critical or irreplaceable files here.</li>
-<li>Scratch storage is accessible in two ways:
-<ol type="1">
-<li>After connecting to the login node <code>epycfe.crc.nd.edu</code>, or</li>
-<li>When working in a scheduled session on the regular login nodes (<code>$ qrsh -q long -pe smp 1</code>).</li>
-</ol></li>
-<li>Compute nodes do not have access to files stored in Cold storage.</li>
-</ol>
-</section>
-</section>
-<section id="access" class="level2">
-<h2 class="anchored" data-anchor-id="access">Access</h2>
+<section id="details" class="level3">
+<h3 class="anchored" data-anchor-id="details">Details</h3>
+<p><strong>Cold (/goldfs/hnc):</strong></p>
 <ul>
-<li>Contact <a href="../pages/people.html">Nathan Muncy</a> after receiving a CRC <a href="https://docs.crc.nd.edu/new_user/obtain_account.html">account</a>.</li>
+<li>Compute (scheduled) nodes to not have access to this partition.</li>
 </ul>
+<p><strong>Scratch (/leadfs/hnc):</strong></p>
+<ul>
+<li>Not intended for project-critical files (no backups).</li>
+<li>Not accessible from the general login node. Either:
+<ol type="1">
+<li>(Preferred) Connect to login node <code>epycfe.crc.nd.edu</code>, or</li>
+<li>From a general login node, start a scheduled session: <code>$ qrsh -q long -pe smp 1</code></li>
+</ol></li>
+</ul>
+<p><strong>Active (/groups/hnc):</strong></p>
+<ul>
+<li>Limited, not intended for intermediate or archival data storage.</li>
+</ul>
+</section>
 </section>
 <section id="ssec:usage" class="level2">
 <h2 class="anchored" data-anchor-id="ssec:usage">Usage</h2>
@@ -470,8 +470,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<section id="dataflow-description" class="level3">
-<h3 class="anchored" data-anchor-id="dataflow-description">Dataflow Description</h3>
+<p><strong>Dataflow Description:</strong></p>
 <ol type="1">
 <li>Cold storage (blue) provides a secure location for organized (e.g.&nbsp;<a href="https://bids-specification.readthedocs.io/en/stable/">BIDS</a>) original data.</li>
 <li>Data is transferred to Scratch (red) for preprocessing and modelling.
@@ -483,6 +482,17 @@ ul.task-list li input[type="checkbox"] {
 <li>Upon publication, files in Active storage are transferred to Cold Storage.</li>
 </ol>
 </section>
+<section id="monitoring" class="level2">
+<h2 class="anchored" data-anchor-id="monitoring">Monitoring</h2>
+<ul>
+<li><p>Quickly index Cold and Scratch directories: <code>$ pan_du -z -s -a -t 10 /path/to/dir</code></p></li>
+<li><p>Active storage details are available at <a href="ondemand.crc.nd.edu">ondemand.crc.nd.edu</a>:</p>
+<ul>
+<li>Files &gt; Group Directory Usage</li>
+<li>Group name: hnc</li>
+<li>(Cold and Scratch may be added in the future)</li>
+</ul></li>
+</ul>
 </section>
 <section id="organization" class="level2">
 <h2 class="anchored" data-anchor-id="organization">Organization</h2>
@@ -497,6 +507,12 @@ ul.task-list li input[type="checkbox"] {
         ├── proj_b
         └── proj_c</code></pre>
 <p>Additionally, it will be useful to set a <a href="https://linuxize.com/post/umask-command-in-linux/" target="_blank">umask</a> to ensure that data is accessible only by the intended individuals.</p>
+</section>
+<section id="access" class="level2">
+<h2 class="anchored" data-anchor-id="access">Access</h2>
+<ul>
+<li>Contact <a href="../pages/people.html">Nathan Muncy</a> after receiving a CRC <a href="https://docs.crc.nd.edu/new_user/obtain_account.html">account</a>.</li>
+</ul>
 
 
 </section>
